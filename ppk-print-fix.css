@@ -94,7 +94,6 @@
 	.wp-site-blocks > footer,
 	.wp-block-template-part,
 	.wp-block-navigation,
-	nav.wp-block-navigation,
 	.site-header,
 	.site-footer,
 	.sharedaddy,
@@ -103,26 +102,10 @@
 	.comment-respond,
 	.wp-block-post-comments,
 	.wp-block-comments,
-	.ppk-print-helper-button {
+	[data-ppk-topbar="1"] {
 		display: none !important;
 	}
 
-	.entry-content,
-	.entry-content div[style*="border-radius:28px"],
-	.entry-content div[style*="linear-gradient"],
-	.entry-content div[style*="display:grid"],
-	.entry-content h1,
-	.entry-content h2,
-	.entry-content table,
-	.entry-content thead,
-	.entry-content th,
-	.entry-content td,
-	.entry-content tr,
-	.entry-content ol,
-	.entry-content li,
-	.entry-content div[style*="border-left:5px solid"] {
-		/* fallbacks handled below via shared selectors */
-	}
 	html, body {
 		background: #ffffff !important;
 	}
@@ -141,8 +124,7 @@
 		display: none !important;
 	}
 
-	[data-ppk-print-root="1"],
-	.entry-content {
+	[data-ppk-print-root="1"] {
 		padding: 0 0 10mm !important;
 		background: #ffffff !important;
 		color: #1a1410 !important;
